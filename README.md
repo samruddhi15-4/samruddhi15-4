@@ -1,110 +1,141 @@
-# Hi, I'm Samruddhi Ahire! 👋
 
-### AI & Data Science Undergraduate | Aspiring Data Engineer
+<h1 align="center">Hi 👋, I'm Samruddhi Ahire</h1>
 
-*Building intelligent solutions through data, technology and innovation.*
+<h3 align="center">AI & Data Science Undergraduate | Aspiring Data Engineer</h3>
 
-[![GitHub](https://img.shields.io/badge/GitHub-samruddhi15--4-181717?style=for-the-badge&logo=github)](https://github.com/samruddhi15-4)
-![Graduation](https://img.shields.io/badge/Graduation-2028-blue?style=for-the-badge)
-![Focus](https://img.shields.io/badge/Focus-Data%20Engineering-purple?style=for-the-badge)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Passionate+about+Data+Engineering;Exploring+AI+%26+Machine+Learning;Building+Real-World+Projects" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Graduation-2028-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Focus-Data%20Engineering-purple?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/University-Sanjivani%20University-orange?style=for-the-badge" />
+</p>
 
 ---
 
 ## 👩‍💻 About Me
 
-I am a third-year B.Tech student specializing in **Artificial Intelligence and Data Science** at Sanjivani University.
+I'm a third-year B.Tech student specializing in **Artificial Intelligence and Data Science** at Sanjivani University.
 
-I am passionate about transforming data into meaningful insights and developing practical technology solutions.
+I enjoy working with data, exploring emerging technologies and developing practical solutions through programming and innovation.
 
 - 🎓 B.Tech – Artificial Intelligence & Data Science
 - 💻 Interested in Data Engineering, AI and Software Development
-- 📊 Exploring ETL pipelines, databases and machine learning
-- 🚀 Building real-world academic and collaborative projects
-- 🌱 Continuously learning and improving my technical skills
-- 🎯 Career Goal: Aspiring Data Engineer
+- 📊 Exploring ETL pipelines, databases and Machine Learning
+- 🚀 Building academic, individual and collaborative projects
+- 🌱 Continuously learning new technologies
+- 🎯 Career Goal: Become a Data Engineer
 
 ---
 
 ## 🛠️ Technical Skills
 
-**Programming Languages**
+### Programming Languages
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp" />
+</p>
 
-**Database & Data Engineering**
+### Database & Data Engineering
 
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![ETL](https://img.shields.io/badge/ETL-Data%20Pipelines-purple?style=flat-square)
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mysql" />
+</p>
 
-**AI & Data Science**
+- SQL
+- ETL Pipelines
+- Data Extraction and Transformation
+- Database Management
 
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-orange?style=flat-square)
-![Data Analysis](https://img.shields.io/badge/Data%20Analysis-2E8B57?style=flat-square)
-![Artificial Intelligence](https://img.shields.io/badge/Artificial%20Intelligence-blueviolet?style=flat-square)
+### AI & Data Science
 
-**Tools & Platforms**
+- Artificial Intelligence
+- Machine Learning
+- Data Analysis
+- Time Series Analysis
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+### Tools & Technologies
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,fastapi" />
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 01. GramSync – Smart Village Complaint Management System
+### 1. GramSync – Smart Village Complaint Management System
 
-A digital platform designed to help citizens submit village-related complaints and track their resolution status.
+A digital platform that enables citizens to submit village-related complaints and track their resolution status.
 
-**Focus:** Civic Technology | Web Development | Complaint Management
+**Key Focus:** Civic Technology | FastAPI | Database Management | Web Development
 
-### 02. DataFlow AI – Automated Data Engineering Pipeline
+### 2. DataFlow AI – Automated Data Engineering Pipeline
 
-A data engineering project focused on extracting data, transforming it, storing it and making it useful for analytics.
+A data engineering project designed to automate data extraction, cleaning, transformation and database storage for analytics.
 
-**Focus:** Python | SQL | ETL | PostgreSQL | Data Engineering
+**Key Focus:** Python | SQL | ETL | PostgreSQL | Data Engineering
 
-### 03. Volatility Forecasting Across Regimes
+### 3. Volatility Forecasting Across Regimes
 
-A collaborative academic project focused on studying financial market volatility across different market regimes.
+A collaborative academic project focused on analyzing financial market volatility under different market regimes.
 
-**Focus:** Machine Learning | Financial Data | Time Series Analysis
+**Key Focus:** Machine Learning | Financial Data | Time Series Analysis
 
 ---
 
-## 🏆 Achievements & Activities
+## 🏆 Achievements & Leadership
 
 - 🥇 Special Appreciation Award – International Hackathon, Chennai
 - 📄 International-level IEEE Paper Presentation
-- 🎤 Active participant in university-level technical presentations
-- 📚 NPTEL – Discrete Mathematics Certification
+- 📚 NPTEL – Discrete Mathematics Course Completion
 - 👩‍💼 Student Council Vice President – AI & DS Department
+- 🎤 Active participant in university-level technical presentations
+- 🤝 Experience in student leadership and event coordination
 
 ---
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=samruddhi15-4&show_icons=true&theme=github_dark&hide_border=true)
+<p align="center">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=samruddhi15-4&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samruddhi15-4&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=samruddhi15-4&layout=compact&theme=github_dark&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=samruddhi15-4&theme=github-dark-blue&hide_border=true)
-
----
-
-## 🤝 Let's Connect
-
-I am always interested in learning, collaborating and building meaningful technology projects.
-
-- 💻 GitHub: [@samruddhi15-4](https://github.com/samruddhi15-4)
-- 📧 Email: [Samruddhiahire301@gmail.com]
-- 🔗 LinkedIn: [https://www.linkedin.com/in/samruddhi-ahire-63051a31b/]
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=samruddhi15-4&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
-### ✨ "Learning continuously. Building consistently. Growing with technology."
+## 📈 Contribution Activity
 
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=samruddhi15-4&theme=tokyo-night&hide_border=true" />
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+<a href="https://github.com/samruddhi15-4">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/samruddhi-ahire-63051a31b/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:samruddhiahire301@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+</p>
+
+---
+
+<h3 align="center">✨ Learning Continuously | Building Consistently | Growing Every Day ✨</h3>
+
+<p align="center">
+  <i>Turning ideas into technology and data into insights.</i>
+</p>
