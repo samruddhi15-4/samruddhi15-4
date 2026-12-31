@@ -1,95 +1,110 @@
+# Hi, I'm Samruddhi Ahire! 👋
 
-<h1 align="center">Samruddhi Ahire</h1>
+### AI & Data Science Undergraduate | Aspiring Data Engineer
 
-<h3 align="center">AI & Data Science Undergraduate | Aspiring Data Engineer</h3>
+*Building intelligent solutions through data, technology and innovation.*
 
-<p align="center">
-  <i>Building intelligent solutions through data, technology and innovation.</i>
-</p>
-
-<p align="center">
-  <a href="https://github.com/samruddhi010203">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-  </a>
-  <img src="https://img.shields.io/badge/Graduation-2028-64748b?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Focus-Data%20Engineering-2563eb?style=flat-square"/>
-</p>
+[![GitHub](https://img.shields.io/badge/GitHub-samruddhi15--4-181717?style=for-the-badge&logo=github)](https://github.com/samruddhi15-4)
+![Graduation](https://img.shields.io/badge/Graduation-2028-blue?style=for-the-badge)
+![Focus](https://img.shields.io/badge/Focus-Data%20Engineering-purple?style=for-the-badge)
 
 ---
 
-## About Me
+## 👩‍💻 About Me
 
-I am a third-year B.Tech student specializing in Artificial Intelligence and Data Science, passionate about building practical technology solutions.
+I am a third-year B.Tech student specializing in **Artificial Intelligence and Data Science** at Sanjivani University.
 
-- Interested in Data Engineering, Artificial Intelligence and Software Development.
-- Exploring data pipelines, databases and machine learning.
-- Developing real-world academic and collaborative projects.
-- Continuously improving my problem-solving and technical skills.
-- Focused on building a strong foundation for a career in technology.
+I am passionate about transforming data into meaningful insights and developing practical technology solutions.
 
-## Technical Skills
+- 🎓 B.Tech – Artificial Intelligence & Data Science
+- 💻 Interested in Data Engineering, AI and Software Development
+- 📊 Exploring ETL pipelines, databases and machine learning
+- 🚀 Building real-world academic and collaborative projects
+- 🌱 Continuously learning and improving my technical skills
+- 🎯 Career Goal: Aspiring Data Engineer
 
-| Category | Technologies |
-|---|---|
-| Programming | Python, Java, C, C++ |
-| Database | SQL, PostgreSQL |
-| AI & Data | Machine Learning, Data Analysis |
-| Tools | Git, GitHub, VS Code |
-| Currently Exploring | Data Engineering, Cloud Computing, DSA |
+---
 
-## Featured Projects
+## 🛠️ Technical Skills
 
-### 01. DataFlow AI
-Automated Data Engineering Pipeline
+**Programming Languages**
 
-- Extracts data from APIs.
-- Cleans and transforms raw datasets.
-- Stores structured data for analysis.
-- Technologies: Python, SQL, PostgreSQL.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
-### 02. GramSync
-Smart Village Complaint Management System
+**Database & Data Engineering**
 
-- Digital platform for village-level complaints.
-- Enables citizens to submit and track complaints.
-- Technologies: Python, APIs, Database, Web Development.
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![ETL](https://img.shields.io/badge/ETL-Data%20Pipelines-purple?style=flat-square)
+
+**AI & Data Science**
+
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-orange?style=flat-square)
+![Data Analysis](https://img.shields.io/badge/Data%20Analysis-2E8B57?style=flat-square)
+![Artificial Intelligence](https://img.shields.io/badge/Artificial%20Intelligence-blueviolet?style=flat-square)
+
+**Tools & Platforms**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+### 01. GramSync – Smart Village Complaint Management System
+
+A digital platform designed to help citizens submit village-related complaints and track their resolution status.
+
+**Focus:** Civic Technology | Web Development | Complaint Management
+
+### 02. DataFlow AI – Automated Data Engineering Pipeline
+
+A data engineering project focused on extracting data, transforming it, storing it and making it useful for analytics.
+
+**Focus:** Python | SQL | ETL | PostgreSQL | Data Engineering
 
 ### 03. Volatility Forecasting Across Regimes
 
-- Academic collaborative project focused on financial volatility forecasting.
-- Explores market regimes and machine learning techniques.
+A collaborative academic project focused on studying financial market volatility across different market regimes.
 
-## Experience & Achievements
-
-- Prompt Engineering Intern – Ethara AI (4 months).
-- Special Appreciation – International Hackathon, Chennai.
-- IEEE International Paper Presentation.
-- NPTEL Certification – Discrete Mathematics.
-- Student Council Vice President – AI & DS Department.
-
-## Leadership & Activities
-
-- Student Council Vice President.
-- Active involvement in student development and technical activities.
-- Experience in event coordination, team collaboration and presentations.
-
-## GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=samruddhi010203&show_icons=true&theme=github_dark&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=samruddhi010203&layout=compact&theme=github_dark&hide_border=true" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=samruddhi010203&theme=github-dark-blue&hide_border=true"/>
-</p>
+**Focus:** Machine Learning | Financial Data | Time Series Analysis
 
 ---
 
-<p align="center">
-  <b>Learn. Build. Innovate. Repeat.</b>
-</p>
+## 🏆 Achievements & Activities
 
-<p align="center">
-  Thank you for visiting my GitHub profile!
-</p>
+- 🥇 Special Appreciation Award – International Hackathon, Chennai
+- 📄 International-level IEEE Paper Presentation
+- 🎤 Active participant in university-level technical presentations
+- 📚 NPTEL – Discrete Mathematics Certification
+- 👩‍💼 Student Council Vice President – AI & DS Department
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=samruddhi15-4&show_icons=true&theme=github_dark&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=samruddhi15-4&layout=compact&theme=github_dark&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=samruddhi15-4&theme=github-dark-blue&hide_border=true)
+
+---
+
+## 🤝 Let's Connect
+
+I am always interested in learning, collaborating and building meaningful technology projects.
+
+- 💻 GitHub: [@samruddhi15-4](https://github.com/samruddhi15-4)
+- 📧 Email: [Samruddhiahire301@gmail.com]
+- 🔗 LinkedIn: [https://www.linkedin.com/in/samruddhi-ahire-63051a31b/]
+
+---
+
+### ✨ "Learning continuously. Building consistently. Growing with technology."
+
