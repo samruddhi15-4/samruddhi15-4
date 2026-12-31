@@ -91,7 +91,7 @@ A collaborative academic project focused on analyzing financial market volatilit
 - 🥇 Special Appreciation Award – International Hackathon, Chennai
 - 📄 International-level IEEE Paper Presentation
 - 📚 NPTEL – Discrete Mathematics Course Completion
-- 👩‍💼 Student Council Vice President – AI & DS Department
+- 👩‍💼 Vice President-Student Activity Council Sanjivani University.
 - 🎤 Active participant in university-level technical presentations
 - 🤝 Experience in student leadership and event coordination
 
